@@ -1,53 +1,30 @@
+[← All films](./README.md) · [Watch the Reel ↗](https://www.instagram.com/neur0swag/reel/Dhg2StlPi78/)
+
 # Catch & Release
 
-[Watch the Reel ↗](https://www.instagram.com/neur0swag/reel/Dhg2StlPi78/) · [All films](./README.md) · **@neur0swag**
+Two guys go fishing. A carp wants a trophy photo.
 
-There’s always a bigger fish. This one brought a camera.
+**19 image prompts** · **13 video prompts**
 
-**32 original prompts** · 19 images · 13 video takes
+**Start here**  
+Make [01](#01) from text alone, then try [T01](#t01) with that image. Watch the man in the red beanie notice the rod before his friend does.
 
-[Make the first frame](#01) · [Find a scene](#shot-list) · [Jump to video prompts](#video-prompts)
-
-## Start here
-
-1. Generate [01](#01) in **ImageGen** with no reference. Save your image as `01`. This pack contains text only. Each image number refers to a frame you make.
-2. Work down the [image prompts](#image-prompts) in order. Attach the listed pictures from left to right. The two early versions with `v1` in the name supply the fish and the net. Make **11 before 10** to get the return angle right.
-3. For each [video take](#video-prompts), give **Happy Wan** just the starting image in the table. Use 4:3, 720p and generated audio on. The takes total 52 seconds. The edit runs 26.79 seconds at 24 fps.
-
-**Try one shot first.** Make [01](#01), feed it to [T01](#t01) and watch the eyes. The man in the beanie should notice the rod before his friend does.
-
-Expand any prompt below to copy its original text. Each video timeline starts at zero inside that take. The times in the table show where the cut begins in the Reel.
+[Images](#image-prompts) · [Video](#video-prompts) · [Featured shot](#t08)
 
 ## Shot list
 
-| Reel | Scene | First frame | Take |
-| ---: | --- | --- | ---: |
-| 0.00s | [Got a light?](#t01) | [01](#01) | 4s |
-| 2.33s | [Something bites](#t02) | [02](#02) | 4s |
-| 4.17s | [A reply from below](#t03) | [03A](#03a) | 3s |
-| 5.54s | [Overboard](#t04) | [04A](#04a) | 5s |
-| 6.96s | [The other end of the line](#t05) | [05](#05) | 4s |
-| 9.58s | [In the landing net](#t06) | [06](#06) | 4s |
-| 11.67s | [The measuring tape](#t07) | [07](#07) | 4s |
-| 13.54s | [The trophy photo](#t08) | [08](#08) | 5s |
-| 16.46s | [A kiss for luck](#t09) | [09A](#09a) | 4s |
-| 18.29s | [Catch and release](#t10) | [10A](#10a) | 4s |
-| 19.92s | [Boots first](#t11) | [11](#11) | 3s |
-| 21.12s | [Catch 047](#t12) | [12](#12) | 4s |
-| 23.96s | [Catch 001](#t13) | [13](#13) | 4s |
+[Got a light?](#t01) · [Something bites](#t02) · [A reply from below](#t03) · [Overboard](#t04) · [The other end of the line](#t05) · [In the landing net](#t06) · [The measuring tape](#t07) · [The trophy photo](#t08) · [A kiss for luck](#t09) · [Catch and release](#t10) · [Boots first](#t11) · [Catch 047](#t12) · [Catch 001](#t13)
 
 ## Image prompts
 
-The four frames ending in **A** rewind a gesture by a beat. For example, the hand is already up in 03. In 03A the water is empty, so the gesture can happen on camera.
+Tap a title to copy a prompt. The numbers link to frames you can generate yourself. Attach references in the order listed.
 
 ### 01
 
-**Got a light?** · Image inputs in order — None
-
-Start here with text alone. Save the result. The red beanie, the moustache and the other man's headlamp will keep the two friends easy to tell apart.
-
 <details>
-<summary>Show image prompt · 01</summary>
+<summary><strong>Got a light? · ImageGen</strong></summary>
+
+Start here with text alone.
 
 ```text
 A single 4:3 LANDSCAPE photograph, edge to edge. A ridiculously candid fishing trip home video freeze-frame. Imagine an unedited photo from a friend's old 2006 digital camera, absurdly real. The opening image of a deadpan Eastern European night fishing comedy. We are IN a small battered open dull aluminum motorboat on a black freshwater lake. 24mm equivalent slightly barrel-distorted camcorder, handheld from the knees of someone seated directly opposite two friends, at arm's length. Their faces are large in the frame, about chest-up, with room behind them to unmistakably read a boat, old outboard motor between them, two slender spinning rods angling out over rippled water, distant black pines, layered low silver mist, a sliver of cold blue grey twilight sky and a couple distant small cottage lights.
@@ -61,12 +38,10 @@ Authentic impromptu direct on-camera flash. Candid, unglamorous, realistically t
 
 ### v1-08
 
-**Casting the carp and catfish** · Image inputs in order — [01](#01)
-
-Borrow the man on the left from 01. This early portrait establishes both fish, their clothes and the way the carp holds a human. Save it for v1-06, 05, 08 and 11.
-
 <details>
-<summary>Show image prompt · v1-08</summary>
+<summary><strong>Casting the carp and catfish · ImageGen</strong></summary>
+
+Use [01](#01).
 
 ```text
 One single full-bleed horizontal 4:3 live-action found photograph. Real muddy freshwater lake bottom at late blue hour, submerged in dark bottle green water, glimmer of rippled surface high overhead, silty light falloff, a few strings of air bubbles and fine sediment caught in a cheap underwater camera flash, muted light and soft low-light digital grain, dingy olive-black shadows. A funny, very matter-of-fact and almost believable accidental photo, taken on an unremarkable fishing trip, imperfectly framed, intimate wide angle 24 mm, direct small flash illuminating wet texture close to the lens, used clothing, no expensive studio polish or saturated tropical colors. These are big REAL freshwater fish who stand upright and have the weary, potbellied build, clothing and everyday mannerisms of working class adult fishermen. Each head is 100% anatomically a real large fish, living, fully integrated into the scaly neck. No human facial features, no people wearing costume heads. Glossy widely spaced side eyes, flat blank natural fish expression, gill plates. Fins, thick scaly arms and webbed fish fingers. The boss is a very large bronze olive common carp with fleshy downturned pale lips and two little barbels, weathered black Adidas-style jacket with three ivory stripes down the sleeves, a short heavy gold curb chain, no hat. His buddy is a dark slate catfish with long whiskers and a khaki fishing bucket hat with headlamp, in an olive fisherman's vest. No supernatural lighting, royalty, monsters, mermaids or ocean elements. No titles, numbers, typography, panels, logos, watermarks or time code. The only human underwater is the stocky sixty-two-year-old man in the deep red docker beanie from photo ONE. Keep his exact broad face and massive gray mustache, knit red hat, soaked woodland camo jacket over a navy and white striped sailor shirt, dark olive rain pants and black rubber boots. The human man in the khaki hat remains up on the lake surface and must not appear here. No cigar or lighter. This is the MONEY SHOT of an absurdly serious trophy catch-and-release fishing photograph, with the roles reversed. The fish has caught A MAN. Take ONLY the red beanie man and lived-in photographic texture from the reference. Change the entire location, camera angle and pose. CENTER: a giant, broad-shouldered carp angler in striped tracksuit and curb chain, carp head large and proud with great fish lips and little barbels, facing the camera. He's carefully holding the ENTIRE LIVING ADULT HUMAN sideways in front of his chest like a trophy catch, cradled in BOTH his arms. One hand supports the man's shoulders and one under his knees from below. Make the fish angler about twice the weight of the guy. Wide enough to read all this but get close enough that the man's face is a meme. The man runs HORIZONTALLY across the entire foreground, his startled upright face and red hat at LEFT, muddy boots to RIGHT, weight sagging in the middle, puffed cheeks, open indignant eyes staring right into lens, surprised but fine, one hand dangling. A single line of tiny air bubbles escapes his mustache. At back right the catfish buddy holds up a small silver digital camera pointing at them. A shabby folding fishing stool, rod and a green pail on the lake bed behind. Everything is really submerged. No humans standing, NO extra fish catch, NO regular-sized fish in their hands. No yellow tag yet. No text.
@@ -76,12 +51,10 @@ One single full-bleed horizontal 4:3 live-action found photograph. Real muddy fr
 
 ### v1-06
 
-**Blocking the net** · Image inputs in order — [v1-08](#v1-08)
-
-Use the early portrait for the fish and the lake bed. Here the useful part is the angle of the hoop. Later, 06 will replace the man's pose.
-
 <details>
-<summary>Show image prompt · v1-06</summary>
+<summary><strong>Blocking the net · ImageGen</strong></summary>
+
+Use [v1-08](#v1-08).
 
 ```text
 A new action photograph set BEFORE the posed catch in image 1. Dramatically different wide side angle. Use ONLY the first image's exact cast and setting and atmospheric colors. One single full-bleed horizontal 4:3 live-action found photograph. Real muddy freshwater lake bottom at late blue hour, submerged in dark bottle green water, glimmer of rippled surface high overhead, silty light falloff, a few strings of air bubbles and fine sediment caught in a cheap underwater camera flash, muted light and soft low-light digital grain, dingy olive-black shadows. A funny, very matter-of-fact and almost believable accidental photo, taken on an unremarkable fishing trip, imperfectly framed, intimate wide angle 24 mm, direct small flash illuminating wet texture close to the lens, used clothing, no expensive studio polish or saturated tropical colors. These are big REAL freshwater fish who stand upright and have the weary, potbellied build, clothing and everyday mannerisms of working class adult fishermen. Each head is 100% anatomically a real large fish, living, fully integrated into the scaly neck. No human facial features, no people wearing costume heads. Glossy widely spaced side eyes, flat blank natural fish expression, gill plates. Fins, thick scaly arms and webbed fish fingers. The boss is a very large bronze olive common carp with fleshy downturned pale lips and two little barbels, weathered black Adidas-style jacket with three ivory stripes down the sleeves, a short heavy gold curb chain, no hat. His buddy is a dark slate catfish with long whiskers and a khaki fishing bucket hat with headlamp, in an olive fisherman's vest. No supernatural lighting, royalty, monsters, mermaids or ocean elements. No titles, numbers, typography, panels, logos, watermarks or time code.  Exactly THREE characters. On the RIGHT of the composition the human from picture 1, in red knit cap with bushy walrus mustache, exact camo jacket, striped sailor shirt and black rubber boots, has just tumbled down from the surface into an ENORMOUS deep olive mesh fishing landing net. The round silver hoop is 1.6 meters across and unmistakably visible in diagonal perspective, he sits bewildered INSIDE the sagging net, knees bent, boots sticking out over the right rim. His face pops up above the rim, eyes wide, cheeks puffed out. Bubbles escaping, one hand gripping the rim. NO mesh over his face. To the LEFT the same whiskered catfish in the khaki bucket hat hauls the LONG handle of the net, its end joined to the left edge of the hoop. A little farther back the same burly carp in three stripe jacket has dropped the rod and is scrambling forward to help, arms out, muddy silt kicks up under his feet. Their pale green bucket and folding chairs on the lakebed read behind the action, submerged old black boxy Mercedes car lights in the background. Camera caught off guard from just above the lake bed, at a roll. Rough flash, dark body of water full of tiny particles, bubbles overhead convey speed. No dry land, no boat, no posing for camera, no second human, no fishing hooks.
@@ -91,12 +64,10 @@ A new action photograph set BEFORE the posed catch in image 1. Dramatically diff
 
 ### 02
 
-**Something bites** · Image inputs in order — [01](#01)
-
-Keep the boat and both faces from 01. The curve of the rod and the cup halfway to the friend's mouth will come back underwater in 05.
-
 <details>
-<summary>Show image prompt · 02</summary>
+<summary><strong>Something bites · ImageGen</strong></summary>
+
+Use [01](#01).
 
 ```text
 Create ONE new photograph, horizontal 4:3 exactly, one full-bleed home video still. It is a new shot in the same event. Use the first image to lock these two specific real men, faces, age, proportions, exact clothes, boat, lake and rendering. Recompose for the new action and angle. Keep the same candid early 2000s MiniDV home video / cheap digicam look, slight wide angle barrel distortion, cool evening exposure, direct on-camera flash, texture and digital softness. Mist, black water, distant cold pine trees, two tiny cottage lights. Unposed and physically believable, rich dark tones, no stylized film colors. No titles, no visible words, no inset, no graphics, no timecode. Cut to a three-quarter SIDE medium shot from low right near the bilge, looking across the boat towards the port gunwale and open water at the right. A sudden violent bite! Hero with the red knit beanie, walrus mustache and striped shirt is the large main figure on LEFT. The same single lit fat cigar hangs sideways between his teeth. Both hands firmly holding ONE spinning rod and reel. He is leaning BACK to fight the pull, his shoulders straining and eyes staring along the rod. The prominent black rod comes from his hands up then curves into a very deep tense bow across the sky, tip pointing DOWN towards the black lake at the RIGHT where a taut line meets a tight white swirl on the water. The reel catches the flash. Friend in khaki bucket hat and navy jacket just behind his shoulder, eyes only now looking up from his little metal thermos cup. Visible gunwale and splash. The horizon is a little tilted with the rocking boat. No lighter anymore. NO fish visible yet.
@@ -106,12 +77,10 @@ Create ONE new photograph, horizontal 4:3 exactly, one full-bleed home video sti
 
 ### 03
 
-**A reply from below** · Image inputs in order — [01](#01)
-
-Use 01 for the edge of the boat and the light. Decide where the hand will break the surface. Save this frame to build 03A.
-
 <details>
-<summary>Show image prompt · 03</summary>
+<summary><strong>A reply from below · ImageGen</strong></summary>
+
+Use [01](#01).
 
 ```text
 Create ONE new photograph, horizontal 4:3 exactly, one full-bleed home video still. It is a new shot in the same event. Use the first image to lock these two specific real men, faces, age, proportions, exact clothes, boat, lake and rendering. Recompose for the new action and angle. Keep the same candid early 2000s MiniDV home video / cheap digicam look, slight wide angle barrel distortion, cool evening exposure, direct on-camera flash, texture and digital softness. Mist, black water, distant cold pine trees, two tiny cottage lights. Unposed and physically believable, rich dark tones, no stylized film colors. No titles, no visible words, no inset, no graphics, no timecode. Dramatically DIFFERENT POV. Jump to the camcorder operator leaning over the side doing a sudden startled tight optical zoom DOWN onto one obscene hand gesture that has just broken the lake's surface. The entire frame is almost all cold black rippled water, the only other things are a diagonal of the worn aluminum gunwale at extreme lower left, a fishing line with a tiny bobbing red and white float a little to one side and a single life-sized wet FISH hand coming UP out of a ring of splash in the middle. No men or faces, no horizon, no other limbs. It's a perfectly readable comical middle finger gesture towards the camera, back of the hand to us, middle finger extended, other fingers curled tight, like someone underwater just gave us the finger. A plausibly real fish person's hand with tiny overlapping olive-bronze carp scales, gray-green webbing and blunt fingertip, bright silver flash droplets. The soaked cuff of a black tracksuit with three parallel off-white side stripes barely breaks through the surface under the hand. The main subject fills half the image height. Caught in camera, almost mundane. Avoid sharp claws, horror or gore.
@@ -121,12 +90,10 @@ Create ONE new photograph, horizontal 4:3 exactly, one full-bleed home video sti
 
 ### 03A
 
-**Clear the surface** · Image inputs in order — [03](#03)
-
-Keep the float and remove the hand. Start T03 here so the audience gets a beat to look at the water before the gesture.
-
 <details>
-<summary>Show image prompt · 03A</summary>
+<summary><strong>Clear the surface · ImageGen</strong></summary>
+
+Use [03](#03).
 
 ```text
 Use the approved still 03 as a composition lock. Make one photoreal horizontal 4:3 home-video frame half a second earlier, immediately before anything breaks the water. Restore only undisturbed, wind-rippled dark lake water in place of the entire wrist, sleeve, finger, splashes and droplets. Retain the worn aluminum gunwale lower left, thin line and red-white float upper right. Frame 15 percent wider to allow a short zoom. Preserve the same lamp reflection, exposure, grain and cool darkness. No visible fish, hands, foam or lettering. The water in the middle should look just like the water in the rest of the lake. Keep natural small choppy ripples all across it. The float is a tiny physical spherical bobber white on top and red below with thin line continuing diagonally up toward top right. Match the original color response, rough everyday photographic texture, lens and exposure. One full-bleed 4:3 landscape photograph, unsmoothed and utterly credible, no borders or overlays.
@@ -136,12 +103,10 @@ Use the approved still 03 as a composition lock. Make one photoreal horizontal 4
 
 ### 04
 
-**Overboard** · Image inputs in order — [01](#01)
-
-Use 01 to place the men in the same boat. Find the angle that shows the rail and both boots as the angler goes over.
-
 <details>
-<summary>Show image prompt · 04</summary>
+<summary><strong>Overboard · ImageGen</strong></summary>
+
+Use [01](#01).
 
 ```text
 Create ONE new photograph, horizontal 4:3 exactly, one full-bleed home video still. It is a new shot in the same event. Use the first image to lock these two specific real men, faces, age, proportions, exact clothes, boat, lake and rendering. Recompose for the new action and angle. Keep the same candid early 2000s MiniDV home video / cheap digicam look, slight wide angle barrel distortion, cool evening exposure, direct on-camera flash, texture and digital softness. Mist, black water, distant cold pine trees, two tiny cottage lights. Unposed and physically believable, rich dark tones, no stylized film colors. No titles, no visible words, no inset, no graphics, no timecode. Action photo at the precise chaotic instant our chunky red beanie man gets yanked HEADFIRST over the side of the boat towards screen RIGHT by a hooked spinning rod. A much wider low shot from INSIDE the boat towards the starboard side, suddenly canted 14 degrees clockwise. He's seen in clear side silhouette flying horizontally above the metal side rail, trailing legs and BOTH heavy black wellington boots kicked UP at left, dark olive pants, camo back, unmistakable red beanie still firmly on his head low at right just touching the water, arms reaching into a sudden white eruption of water. His face can be obscured. Freeze the droplets lit by the flash. His buddy wearing a khaki hat and navy puffer remains in the boat on far LEFT, recoiling from the splash, thermos cup spilling midswing, utterly baffled. Comedy of a spectacular accidental tumble, convincing gravity. The rod is being lost into the water, keep most of it out of frame. No cigar or flame, no fish yet.
@@ -151,12 +116,10 @@ Create ONE new photograph, horizontal 4:3 exactly, one full-bleed home video sti
 
 ### 04A
 
-**Plant both boots** · Image inputs in order — [04](#04) · [02](#02)
-
-Use 04 for the camera position and 02 for the face and rod. Reset the action until the boots touch the floor. Feed this version to T04.
-
 <details>
-<summary>Show image prompt · 04A</summary>
+<summary><strong>Plant both boots · ImageGen</strong></summary>
+
+Use [04](#04), then [02](#02).
 
 ```text
 One candid horizontal 4:3 image. Use 04 to lock the low, wide, across-the-boat view, interior clutter, friend at far left, water and clothes. Use 02 only for the red-beanie man’s face and rod. Stage the instant BEFORE the fall. The heavy angler is still inside the boat, side view, boots planted against a rib of the metal floor on the left, bent knees, hips well inside the rail. Both hands strain on the rod handle low toward screen right, its tip already out of frame. His belly is close to but clear of the rail. Far left his seated friend holds a steel thermos in one hand and a small cup in the other. Almost level horizon. Calm dark lake, cold lamp, real weight, worn wet materials. No flight, splash, airborne tea, cigar, fish or graphics. Reference one is the location and screen axis. The second reference identifies both adult faces, not pose. Show the standing man in a full body low forward crouch seen from his near side and a little behind, his footwear flat on the deck and his back rounded. His companion still expects an ordinary fish, lips closed. Keep the aluminum rail visible between the standing man and the calm lake, with a clear path to fall to the right. Match the original color response, rough everyday photographic texture, lens and exposure. One full-bleed 4:3 landscape photograph, unsmoothed and utterly credible, no borders or overlays.
@@ -166,12 +129,10 @@ One candid horizontal 4:3 image. Use 04 to lock the low, wide, across-the-boat v
 
 ### 05
 
-**The other end of the line** · Image inputs in order — [v1-08](#v1-08) · [02](#02)
-
-Take the fish and the murky light from v1-08. Match the rod and cup in 02. The two crews are doing exactly the same thing on opposite ends of the line.
-
 <details>
-<summary>Show image prompt · 05</summary>
+<summary><strong>The other end of the line · ImageGen</strong></summary>
+
+Use [v1-08](#v1-08), then [02](#02).
 
 ```text
 Create a shot BEFORE the trophy portrait. IMAGE 1 supplies the exact fish cast and underwater photographic finish only. IMAGE 2 is a compositional guide ONLY. Create a hilarious nearly identical underwater mirror of the struggle with the bowed rod in photo 2, but EVERY person has been replaced by a real anthropomorphic fish and they are on the bottom of a submerged lake. ZERO humans, no men, NO red hat, no boat. One single full-bleed horizontal 4:3 live-action found photograph. Real muddy freshwater lake bottom at late blue hour, submerged in dark bottle green water, glimmer of rippled surface high overhead, silty light falloff, a few strings of air bubbles and fine sediment caught in a cheap underwater camera flash, muted light and soft low-light digital grain, dingy olive-black shadows. A funny, very matter-of-fact and almost believable accidental photo, taken on an unremarkable fishing trip, imperfectly framed, intimate wide angle 24 mm, direct small flash illuminating wet texture close to the lens, used clothing, no expensive studio polish or saturated tropical colors. These are big REAL freshwater fish who stand upright and have the weary, potbellied build, clothing and everyday mannerisms of working class adult fishermen. Each head is 100% anatomically a real large fish, living, fully integrated into the scaly neck. No human facial features, no people wearing costume heads. Glossy widely spaced side eyes, flat blank natural fish expression, gill plates. Fins, thick scaly arms and webbed fish fingers. The boss is a very large bronze olive common carp with fleshy downturned pale lips and two little barbels, weathered black Adidas-style jacket with three ivory stripes down the sleeves, a short heavy gold curb chain, no hat. His buddy is a dark slate catfish with long whiskers and a khaki fishing bucket hat with headlamp, in an olive fisherman's vest. No supernatural lighting, royalty, monsters, mermaids or ocean elements. No titles, numbers, typography, panels, logos, watermarks or time code.  The same thick-necked bronze carp from photo 1 on LEFT is seated leaning sharply BACK, both scaly hands gripping a single cork fishing rod and its reel with great exertion. He is fishing UPWARD toward the surface. The rod bows dramatically across the top of the photo and the thin line runs UPWARDS off the top-right towards the surface. He looks up to the RIGHT. Catfish buddy from photo 1, bucket hat, lamp and whiskers, behind him leaning in with tiny stainless steel thermos cup raised, as in the second photo. Their folding camping stools are planted in the mud, a green bucket and a battered thermos at their feet. A sunken old black boxy 1990s Mercedes sedan is faintly visible on the lake bed off behind them, two dim yellowish headlight beams through silt. Ripples on bright surface overhead, air bubbles rise around the anglers. A close shot that favors the two fish faces and arch of the rod. Camera on the bottom of the lake looking UP. The absurd reversal is immediately clear. Don't include any sky, land, boat deck or human.
@@ -181,12 +142,10 @@ Create a shot BEFORE the trophy portrait. IMAGE 1 supplies the exact fish cast a
 
 ### 06
 
-**In the landing net** · Image inputs in order — [01](#01) · [05](#05) · [v1-06](#v1-06)
-
-Use 01 for the man, 05 for both fish and the light, and v1-06 for the net layout. Keep the rim below his eyes.
-
 <details>
-<summary>Show image prompt · 06</summary>
+<summary><strong>In the landing net · ImageGen</strong></summary>
+
+Use [01](#01), then [05](#05), then [v1-06](#v1-06).
 
 ```text
 Make ONE new horizontal 4:3 live-action camera still. Unretouched underwater point-and-shoot documentary photograph with cheap on-axis strobe. Color match the little pool of visibility in the underwater reference precisely: very dark, dirty bottle-green freshwater fading quickly to charcoal, muted olive browns, mossy green on the shadows, a faint cooler silver-green overhead, a worn burgundy-red cap. No teal hue shift or amber color wash. Keep the recognisable photoreal subjects and the dry comedy. The only impossible fact in this real dive photograph is the fish people. Think reportage of real actors in a water tank, one physical camera and one exposure. Slight CCD grain and modest resolution, imperfect focus away from the subject, faint veiling scatter between the camera and distant objects. Capture the soft uneven fabric, trapped air under the cloth and tiny floating fibers. No outlined details, digital painting, render sheen, exaggerated eyes, plastic skin, fake sharpening, glitter, perfect strings of pearl bubbles or magical effects. No typography, overlays, borders or timecode.
@@ -200,12 +159,10 @@ The moment a huge fisherman has been scooped into an oversize olive mesh landing
 
 ### 07
 
-**The measuring tape** · Image inputs in order — [01](#01) · [06](#06) · [05](#05)
-
-Take the face from 01, wet clothes and exposure from 06, and both fish from 05. Keep the tape visible from the hat to the boots.
-
 <details>
-<summary>Show image prompt · 07</summary>
+<summary><strong>The measuring tape · ImageGen</strong></summary>
+
+Use [01](#01), then [06](#06), then [05](#05).
 
 ```text
 Make ONE new horizontal 4:3 live-action camera still. Unretouched underwater point-and-shoot documentary photograph with cheap on-axis strobe. Color match the little pool of visibility in the underwater reference precisely: very dark, dirty bottle-green freshwater fading quickly to charcoal, muted olive browns, mossy green on the shadows, a faint cooler silver-green overhead, a worn burgundy-red cap. No teal hue shift or amber color wash. Keep the recognisable photoreal subjects and the dry comedy. The only impossible fact in this real dive photograph is the fish people. Think reportage of real actors in a water tank, one physical camera and one exposure. Slight CCD grain and modest resolution, imperfect focus away from the subject, faint veiling scatter between the camera and distant objects. Capture the soft uneven fabric, trapped air under the cloth and tiny floating fibers. No outlined details, digital painting, render sheen, exaggerated eyes, plastic skin, fake sharpening, glitter, perfect strings of pearl bubbles or magical effects. No typography, overlays, borders or timecode.
@@ -220,12 +177,10 @@ A yellow tape measure is pulled taut parallel to his body on the far edge of the
 
 ### 08
 
-**The trophy photo** · Image inputs in order — [06](#06) · [01](#01) · [v1-08](#v1-08)
-
-Take the water and light from 06, the face from 01 and the pose from v1-08. Move behind the catfish so the viewer can see the same trophy twice, full size and on the little screen.
-
 <details>
-<summary>Show image prompt · 08</summary>
+<summary><strong>The trophy photo · ImageGen</strong></summary>
+
+Use [06](#06), then [01](#01), then [v1-08](#v1-08).
 
 ```text
 Create the corrected trophy photograph scene, ONE landscape 4:3 shot. First photo is the highest priority guide to the realism, faces, fish, lighting and dark green water. Photo 2 shows the exact stout man on the left with red hat for lifelike face likeness. Last photo 3 is a rough reference for the BIG CARP HOLDING THE GUY IN ITS ARMS, this action only. Throw out photo 3's setup and the camera location. Change the viewpoint completely.
@@ -239,12 +194,10 @@ The subject occupying most of the picture is a huge living bronze common carp in
 
 ### 09
 
-**A kiss for luck** · Image inputs in order — [01](#01) · [06](#06) · [08](#08)
-
-Use 01 for the man's profile, 06 for wet skin and 08 for the carp's grip. Work out the point of contact in profile.
-
 <details>
-<summary>Show image prompt · 09</summary>
+<summary><strong>A kiss for luck · ImageGen</strong></summary>
+
+Use [01](#01), then [06](#06), then [08](#08).
 
 ```text
 A single 4:3 landscape documentary photo in this same series. A good-luck KISS on the forehead. Shoot it in a close SIDE PROFILE of TWO faces at the very instant of a resounding smooch, like a fisherman saying goodbye to his prize before he releases it. Photograph the detail with humanity and a completely straight face. This should be incredibly funny because they look so real. 
@@ -258,12 +211,10 @@ Image 1: use the real photographed man from the LEFT and his exact gently closed
 
 ### 09A
 
-**Leave a gap** · Image inputs in order — [09](#09)
-
-Use 09 to keep both faces in place, then leave a sliver of water between them. T09 needs that space for the kiss.
-
 <details>
-<summary>Show image prompt · 09A</summary>
+<summary><strong>Leave a gap · ImageGen</strong></summary>
+
+Use [09](#09).
 
 ```text
 Use approved still 09 as the exact face, scale and lighting reference. Rewind the pose by half a second. Keep the weathered adult man left in profile, heavy wet moustache, red knit cap, unretouched pores, one eye half open. On the right draw the carp’s head back just enough to leave 5–8 cm of clear green water between fleshy closed lips and the bare forehead below the hat. Lips rounded at rest, unmistakable side profile, barbels to the side of the temple. Include a small margin for a 12 percent zoom. Same murky lake, practical close light, soft noisy shadows. One photoreal horizontal 4:3 still. A plainly visible strip of green water separates the two silhouettes left and right. The moustached older fisherman looks up warily with just his eye, head still. The carp is angled down to the red hat brim. Large soft peach-pink carp lips with natural folds exactly as in the original, closed at rest. Keep the man as photographic as in the source. Match the original color response, rough everyday photographic texture, lens and exposure. One full-bleed 4:3 landscape photograph, unsmoothed and utterly credible, no borders or overlays.
@@ -273,12 +224,10 @@ Use approved still 09 as the exact face, scale and lighting reference. Rewind th
 
 ### 11
 
-**Boots first** · Image inputs in order — [01](#01) · [04](#04) · [v1-08](#v1-08)
-
-Make this before 10. Use 01 for the boat, reverse the path from 04 and recover the wet face from v1-08. This gives the underwater shot a destination.
-
 <details>
-<summary>Show image prompt · 11</summary>
+<summary><strong>Boots first · ImageGen</strong></summary>
+
+Use [01](#01), then [04](#04), then [v1-08](#v1-08).
 
 ```text
 Create ONE new photograph, horizontal 4:3 exactly, one full-bleed home video still. It is a new shot in the same event. Use the first image to lock these two specific real men, faces, age, proportions, exact clothes, boat, lake and rendering. Recompose for the new action and angle. Keep the same candid early 2000s MiniDV home video / cheap digicam look, slight wide angle barrel distortion, cool evening exposure, direct on-camera flash, texture and digital softness. Mist, black water, distant cold pine trees, two tiny cottage lights. Unposed and physically believable, rich dark tones, no stylized film colors. No titles, no visible words, no inset, no graphics, no timecode. Image 1 sets the BOAT, LAKE and buddy. Image 2 is an earlier plunge, this time the action is REVERSED. Image 3 for the red beanie man's exact face. A violently funny handheld wide-angle horizontal freeze-frame. It's a new surprisingly low view from INSIDE the boat looking up PAST the gunwale at the old man being tossed OUT OF THE WATER AND BACK INTO THE BOAT. The aluminum boat's rim forms a low diagonal from lower left to mid right. Close cropped back of navy jacket and khaki bucket hat of his astonished companion ducking protectively, very low on frame LEFT. The hero, a soaking wet stocky old man in a red beanie and camo jacket, black-and-white striped shirt and black rubber boots, is frozen falling BOTTOM FIRST, splayed and startled directly TOWARDS the lens. Both boot soles are coming straight at the lens, hugely foreshortened, knees folded upwards, BOTH arms flung out, his wide-eyed face and huge soaked gray walrus mustache between the knees, clearly visible. He is looking right at us. A trail of water streams off his boots. A great plume of white spray from the lake rises from behind him to RIGHT, backlit droplets in the flash. The man is airborne just above the boat. The lake, dark pine forest and mist recognizable across the horizon. Impact is just about to happen, huge action, framing a bit off as camera recoils. No cigar, nothing in his hands, no more fishing rod, no visible fish, no net.
@@ -288,12 +237,10 @@ Create ONE new photograph, horizontal 4:3 exactly, one full-bleed home video sti
 
 ### 10
 
-**Catch and release** · Image inputs in order — [08](#08) · [06](#06) · [11](#11)
-
-Use 08 and 06 for the pair underwater. Use 11 to place the hull and aim the release beside it.
-
 <details>
-<summary>Show image prompt · 10</summary>
+<summary><strong>Catch and release · ImageGen</strong></summary>
+
+Use [08](#08), then [06](#06), then [11](#11).
 
 ```text
 One new landscape 4:3 photograph. UNDERWATER view of the release of the human catch. Think a real photojournalist with a waterproof compact camera, not a posed hero or an illustration. Cast and human face from underwater pictures 1 and 2. Photo 3 ONLY tells you the next moment from the boat. This photograph is completely submerged and a moment earlier. Exactly one red cap fisherman and one giant carp with gold chain and three pale stripes on its dark track sleeves.
@@ -311,12 +258,10 @@ Dark real silty lake, same late dusk olive and faded blue color palette. Low-out
 
 ### 10A
 
-**Put the weight back in his hands** · Image inputs in order — [10](#10)
-
-Start from 10. Bend the carp's elbows until the back and thighs rest on both hands. Save that instant for T10.
-
 <details>
-<summary>Show image prompt · 10A</summary>
+<summary><strong>Put the weight back in his hands · ImageGen</strong></summary>
+
+Use [10](#10).
 
 ```text
 Use still 10 as the exact underwater camera and light. Keep the striped tracksuit shoulders and chain at bottom right, the readable water surface and dark boat at upper left. Show the same man one half-second before release, closer to the carp, folded knees, both heavy boots visible. The carp’s elbows flex under the weight, one palm in solid contact under the upper back and one under the thighs, compressing the soaked cloth. There is clear open water above the man alongside the outside of the hull. Keep the adult proportions, rough skin and wet red hat. Spontaneous horizontal 4:3 photo, cold local light, a few specks of silt, no neat bubble trails or action streaks. This is one moment EARLIER than reference. Essential change: there is absolutely NO GAP between either scaled hand and the adult. The two forearms in three-striped black sleeves wrap around the load, left gloved-looking golden scaled hand cupping the underside of his folded thighs, right hand cupping the fabric behind his shoulder blade under his armpit. The wet fabric is bunched over the supporting fingers. Keep the dark hull well apart from his two boots. He has NOT been thrown yet. Match the original color response, rough everyday photographic texture, lens and exposure. One full-bleed 4:3 landscape photograph, unsmoothed and utterly credible, no borders or overlays.
@@ -326,12 +271,10 @@ Use still 10 as the exact underwater camera and light. Keep the striped tracksui
 
 ### 12
 
-**Catch 047** · Image inputs in order — [01](#01) · [11](#11)
-
-Carry the faces over from 01 and the soaked clothes from 11. Check the three digits on the fresh yellow tag before animating.
-
 <details>
-<summary>Show image prompt · 12</summary>
+<summary><strong>Catch 047 · ImageGen</strong></summary>
+
+Use [01](#01), then [11](#11).
 
 ```text
 Create ONE new photograph, horizontal 4:3 exactly, one full-bleed home video still. It is a new shot in the same event. Use the first image to lock these two specific real men, faces, age, proportions, exact clothes, boat, lake and rendering. Recompose for the new action and angle. Keep the same candid early 2000s MiniDV home video / cheap digicam look, slight wide angle barrel distortion, cool evening exposure, direct on-camera flash, texture and digital softness. Mist, black water, distant cold pine trees, two tiny cottage lights. Unposed and physically believable, rich dark tones, no stylized film colors. No titles, no visible words, no inset, no graphics, no timecode. The new moment a few seconds AFTER photo two. Back inside the boat. An intimate tight candid CLOSE-UP focused on the drenched man in the red knit beanie's face and one SINGLE bright YELLOW plastic tag on the earlobe closest to the camera, our punchline. He's now slumped on the bench. His head fills the frame LEFT and CENTER. He turns to look slightly down and toward screen LEFT. We finally see his LEFT ear in profile on the right side of his head below the soaked red hat, which was hidden before. Attached like a clip-on earring to his earlobe is a SINGLE bright canary-yellow pentagonal rectangular plastic fish research tag dangling down about 4 cm. It is just like a miniature livestock tag with a matching circular yellow rivet at the top, narrow top and slightly flared rectangular base. On its flat yellow face, clearly printed in large bold black digits is ONLY "047". Light glistens on the plastic. No injury. His gray mustache is bedraggled with actual streams of water dripping down its ends, a little duckweed on his wet camo shoulder. Hilariously silent, shivering, vacant, thousand-yard stare. No cigar. Behind him at screen right, out of focus, his lean friend in the navy jacket and bucket hat bends down to quietly pack the rods by the outboard. The only gap between them shows dim wet blue lake and misty pines and a single distant gold light. The light falls off rapidly past the foreground. No more splashing. Same natural old unfiltered digital camera with cold direct flash. No writing except 047 on that one little yellow ear tag. No text anywhere else, no titles, NO other visible tags.
@@ -341,12 +284,10 @@ Create ONE new photograph, horizontal 4:3 exactly, one full-bleed home video sti
 
 ### 13
 
-**Catch 001** · Image inputs in order — [01](#01) · [12](#12)
-
-Use the friend on the right in 01 and the shape of the tag from 12. Show the older tag beside his face with both zeros legible.
-
 <details>
-<summary>Show image prompt · 13</summary>
+<summary><strong>Catch 001 · ImageGen</strong></summary>
+
+Use [01](#01), then [12](#12).
 
 ```text
 New single full-bleed 4:3 LANDSCAPE close-up photo, the quiet last punchline of this comedy. One second after the second reference, the handheld camera has suddenly zoomed over to the OLD GUY IN THE KHAKI BUCKET HAT. Only the lanky old man from the RIGHT side of image 1 is in this frame. Preserve the exact distinctive thin man's weathered stubbled face with deep eye wrinkles, navy blue worn nylon puffer, the exact khaki floppy bucket hat and the same little headlamp. The little lamp is off. He has turned to look towards his friend just off screen LEFT. His expression is beautifully dry, an extremely subtle knowing look, one eyebrow slightly up, absolutely no smile, lips pressed tight. Frame this man close enough to clearly read both his eyes and the one object he's showing, like a mate just crash zoomed in with a slightly wide old camcorder, little tilt and tiny imperfections. 
@@ -356,18 +297,18 @@ The only thing new: the thin man has just taken out HIS OWN OLD NUMBER TAG which
 
 </details>
 
+[↑ Back to top](#catch--release) · [All films](./README.md)
+
 ## Video prompts
 
-Each take uses one first frame. Click its number to find the image prompt.
+Tap a title to open the original prompt. Copy the text in the box.
 
 ### T01
 
-**Got a light?** · 4s · First frame [01](#01)
-
-The man in the red hat hears the reel first. His friend is still shielding the flame.
-
 <details>
-<summary>Show video prompt · T01</summary>
+<summary><strong>Got a light? · Happy Wan</strong></summary>
+
+Start with [01](#01).
 
 ```text
 4 s, 4:3. A boatmate catches a cigar light interrupted by a reel ticking behind the men.
@@ -398,16 +339,12 @@ Tiny flame hiss, inhale, lid click at 1.75, hull lap and a dry reel chatter at 2
 
 </details>
 
-[↑ Shot list](#shot-list)
-
 ### T02
 
-**Something bites** · 4s · First frame [02](#02)
-
-Hold the bend in the rod. The cup in the background gives the next crew a pose to copy.
-
 <details>
-<summary>Show video prompt · T02</summary>
+<summary><strong>Something bites · Happy Wan</strong></summary>
+
+Start with [02](#02).
 
 ```text
 4 s, 4:3. A heavy unseen catch wins line from the man in the red cap.
@@ -438,16 +375,12 @@ Two rattles of the drag, one sustained whine from the second pull. Location soun
 
 </details>
 
-[↑ Shot list](#shot-list)
-
 ### T03
 
-**A reply from below** · 3s · First frame [03A](#03a)
-
-Let the camera overshoot the hand. The person filming was watching the float.
-
 <details>
-<summary>Show video prompt · T03</summary>
+<summary><strong>A reply from below · Happy Wan</strong></summary>
+
+Start with [03A](#03a).
 
 ```text
 3 s, 4:3. A scaled hand rudely flips off the people in the boat beside their bobber and disappears.
@@ -478,16 +411,12 @@ Reel cuts out at the splash. A short plop, a taut line squeal. Location sound on
 
 </details>
 
-[↑ Shot list](#shot-list)
-
 ### T04
 
-**Overboard** · 5s · First frame [04A](#04a)
-
-The grip goes first, then the hips and boots. Wait for the heels to lift before the camera flinches.
-
 <details>
-<summary>Show video prompt · T04</summary>
+<summary><strong>Overboard · Happy Wan</strong></summary>
+
+Start with [04A](#04a).
 
 ```text
 5 s, 4:3. A loaded fishing rod yanks a stocky older angler headfirst over the right side of a small skiff in one violent pull.
@@ -520,16 +449,12 @@ Bench creaks, rubber scuffs at 1.46, one metal cup clanks, then a heavy splash c
 
 </details>
 
-[↑ Shot list](#shot-list)
-
 ### T05
 
-**The other end of the line** · 4s · First frame [05](#05)
-
-Look for three small nods. The catfish follows the carp a fraction late while the cup stays level.
-
 <details>
-<summary>Show video prompt · T05</summary>
+<summary><strong>The other end of the line · Happy Wan</strong></summary>
+
+Start with [05](#05).
 
 ```text
 4 s, 4:3. Two deadpan fish anglers nod their heads to the same slow groove while playing a catch. Three distinct head bobs, like two friends quietly feeling the beat.
@@ -562,16 +487,12 @@ Distant splash tail, faint drag clicks and fabric swish. The pulse is a performa
 
 </details>
 
-[↑ Shot list](#shot-list)
-
 ### T06
 
-**In the landing net** · 4s · First frame [06](#06)
-
-The mesh takes the weight. The sand moves only where the hoop scrapes the bottom.
-
 <details>
-<summary>Show video prompt · T06</summary>
+<summary><strong>In the landing net · Happy Wan</strong></summary>
+
+Start with [06](#06).
 
 ```text
 4 s, 4:3. A fully clothed older man is the heavy catch already inside a landing net.
@@ -602,16 +523,12 @@ Low grit rasp, an involuntary exhale, muted metal settling on stones. Location s
 
 </details>
 
-[↑ Shot list](#shot-list)
-
 ### T07
 
-**The measuring tape** · 4s · First frame [07](#07)
-
-Watch the boot. The man points his toe to gain an inch. The catfish measures at the heel anyway.
-
 <details>
-<summary>Show video prompt · T07</summary>
+<summary><strong>The measuring tape · Happy Wan</strong></summary>
+
+Start with [07](#07).
 
 ```text
 4 s, 4:3. Two fish check the length of a grown fisherman on a padded measuring mat. He tries to see his score.
@@ -642,16 +559,12 @@ Soft rubber scrape and a single tape lock click at 1.83. Location sound only. No
 
 </details>
 
-[↑ Shot list](#shot-list)
-
 ### T08
 
-**The trophy photo** · 5s · First frame [08](#08)
-
-The carp is ready for the photo. Wait for the man to find the lens, then fire the flash once.
-
 <details>
-<summary>Show video prompt · T08</summary>
+<summary><strong>The trophy photo · Happy Wan</strong></summary>
+
+Start with [08](#08).
 
 ```text
 5 s, 4:3. A proud carp presents his catch to a compact camera. The reluctant man in his arms finally looks at its lens.
@@ -684,16 +597,12 @@ Half-press focus beep at 2.42, then one click precisely with the flash at 3.33. 
 
 </details>
 
-[↑ Shot list](#shot-list)
-
 ### T09
 
-**A kiss for luck** · 4s · First frame [09A](#09a)
-
-Keep the camera in profile so the forehead and lips separate cleanly after one kiss.
-
 <details>
-<summary>Show video prompt · T09</summary>
+<summary><strong>A kiss for luck · Happy Wan</strong></summary>
+
+Start with [09A](#09a).
 
 ```text
 4 s, 4:3. A common carp gives the fisherman a single unmistakable good-luck kiss high on his forehead.
@@ -724,16 +633,12 @@ One small wet smack exactly at contact, 1.38. Quiet suspended water. Location so
 
 </details>
 
-[↑ Shot list](#shot-list)
-
 ### T10
 
-**Catch and release** · 4s · First frame [10A](#10a)
-
-Show the empty palms for a beat after the push. The man keeps moving toward the surface.
-
 <details>
-<summary>Show video prompt · T10</summary>
+<summary><strong>Catch and release · Happy Wan</strong></summary>
+
+Start with [10A](#10a).
 
 ```text
 4 s, 4:3. A carp gives a human catch a firm two-handed boost back up through the clear water beside a skiff.
@@ -765,16 +670,12 @@ Fabric shifting, then rising displaced water with the push. Surface slap as the 
 
 </details>
 
-[↑ Shot list](#shot-list)
-
 ### T11
 
-**Boots first** · 3s · First frame [11](#11)
-
-The boot fills the frame. Let the camera duck and miss the landing.
-
 <details>
-<summary>Show video prompt · T11</summary>
+<summary><strong>Boots first · Happy Wan</strong></summary>
+
+Start with [11](#11).
 
 ```text
 3 s, 4:3. Continue a boot-first arrival already in midair. The person filming ducks as the soaked angler lands in the skiff.
@@ -804,16 +705,12 @@ Broad splash at the start. Hollow hull impact at 0.71, brief aluminum buzz, drip
 
 </details>
 
-[↑ Shot list](#shot-list)
-
 ### T12
 
-**Catch 047** · 4s · First frame [12](#12)
-
-Hold on 047 long enough to read it. His friend is already putting the rods away.
-
 <details>
-<summary>Show video prompt · T12</summary>
+<summary><strong>Catch 047 · Happy Wan</strong></summary>
+
+Start with [12](#12).
 
 ```text
 4 s, 4:3. A soaked fisherman stares blankly while a fresh yellow tag marked 047 hangs from his ear.
@@ -845,16 +742,12 @@ Water dripping off whiskers, a short inhale and distant rod hardware. Location s
 
 </details>
 
-[↑ Shot list](#shot-list)
-
 ### T13
 
-**Catch 001** · 4s · First frame [13](#13)
-
-Keep the old 001 and the friend's face in the same shot. He never has to explain it.
-
 <details>
-<summary>Show video prompt · T13</summary>
+<summary><strong>Catch 001 · Happy Wan</strong></summary>
+
+Start with [13](#13).
 
 ```text
 4 s, 4:3. The other fisherman silently reveals he was catch number 001 long ago.
@@ -884,6 +777,4 @@ One tiny chain rattle dying away, a quiet lap against the hull. Location sound o
 
 </details>
 
-[↑ Shot list](#shot-list)
-
-[Watch Catch & Release](https://www.instagram.com/neur0swag/reel/Dhg2StlPi78/) · [More from @neur0swag](https://www.instagram.com/neur0swag/)
+[↑ Back to top](#catch--release) · [All films](./README.md)

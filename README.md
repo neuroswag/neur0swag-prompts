@@ -1,13 +1,22 @@
-# neur0swag* / film prompts
+# neur0swag* / Film prompts
 
-[Watch on Instagram](https://www.instagram.com/neur0swag/) · Original prompts and shot notes by **@neur0swag**
+[Watch on Instagram ↗](https://www.instagram.com/neur0swag/) · **6 films** · 82 image prompts · 67 video prompts
 
-## 01 · [Catch & Release](./catch-and-release.md)
+**Pick your film** for the full set or jump straight to a scene.
 
-Two guys go fishing. A carp wants a trophy photo.
+| Film | Prompts | Try one shot |
+| :--- | ---: | :--- |
+| **[First Contact](./first-contact.md)** | 32 | [Two mechanics, one UFO](./first-contact.md#t03) |
+| **[Catch & Release](./catch-and-release.md)** | 32 | [A carp takes a trophy photo](./catch-and-release.md#t08) |
+| **[Dead Crowd](./dead-crowd.md)** | 32 | [A selfie with the dead](./dead-crowd.md#g) |
+| **[Last Token](./last-token.md)** | 1 | [ChatGPT vs. Claude](./last-token.md#t01) |
+| **[Mona Lisa](./mona-lisa.md)** | 35 | [The giveaway smile](./mona-lisa.md#t12) |
+| **[No Goose — No Exit](./no-goose-no-exit.md)** | 17 | [A bicycle keeps up with a bullet train](./no-goose-no-exit.md#t08) |
 
-**[Open all 32 prompts →](./catch-and-release.md)**
+### Make a shot
 
-Start with a blank frame or jump straight to the [underwater reveal](./catch-and-release.md#t05), [trophy photo](./catch-and-release.md#t08) or [last shot](./catch-and-release.md#t13). Each take links back to the still it starts from.
+1. Tap a shot title to reveal the prompt. Copy the text in the box.
+2. For a still, add your own reference images in the order listed. For motion, supply your own starting frame where requested.
+3. Want a quick test from scratch? Make [the two fishermen](./catch-and-release.md#01), then animate [the ticking reel](./catch-and-release.md#t01).
 
-[Watch the Reel ↗](https://www.instagram.com/neur0swag/reel/Dhg2StlPi78/) · 4:3 · 26.79 s · ImageGen + Happy Wan
+These are the original generation prompts. Source images are yours to create.
