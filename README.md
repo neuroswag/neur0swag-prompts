@@ -1,11 +1,12 @@
 # neur0swag* / Film prompts
 
-[Watch on Instagram ↗](https://www.instagram.com/neur0swag/) · **6 films** · 94 image prompts · 78 video prompts
+[Watch on Instagram ↗](https://www.instagram.com/neur0swag/) · Image and video prompts from my Reels
 
 **Pick your film** for the full set or jump straight to a scene.
 
 | Film | Prompts | Try one shot |
 | :--- | ---: | :--- |
+| **[Grand Theft Lighter](./grand-theft-lighter.md)** | 37 | [Shake out the hoodie](./grand-theft-lighter.md#t05) |
 | **[First Contact](./first-contact.md)** | 32 | [Two mechanics, one UFO](./first-contact.md#t03) |
 | **[Catch & Release](./catch-and-release.md)** | 32 | [A carp takes a trophy photo](./catch-and-release.md#t08) |
 | **[Dead Crowd](./dead-crowd.md)** | 32 | [A selfie with the dead](./dead-crowd.md#g) |
