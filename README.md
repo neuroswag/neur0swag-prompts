@@ -1,6 +1,6 @@
 # neur0swag* / Film prompts
 
-[Watch on Instagram ↗](https://www.instagram.com/neur0swag/) · **6 films** · 82 image prompts · 67 video prompts
+[Watch on Instagram ↗](https://www.instagram.com/neur0swag/) · **6 films** · 94 image prompts · 78 video prompts
 
 **Pick your film** for the full set or jump straight to a scene.
 
@@ -9,9 +9,9 @@
 | **[First Contact](./first-contact.md)** | 32 | [Two mechanics, one UFO](./first-contact.md#t03) |
 | **[Catch & Release](./catch-and-release.md)** | 32 | [A carp takes a trophy photo](./catch-and-release.md#t08) |
 | **[Dead Crowd](./dead-crowd.md)** | 32 | [A selfie with the dead](./dead-crowd.md#g) |
-| **[Last Token](./last-token.md)** | 1 | [ChatGPT vs. Claude](./last-token.md#t01) |
 | **[Mona Lisa](./mona-lisa.md)** | 35 | [The giveaway smile](./mona-lisa.md#t12) |
 | **[No Goose — No Exit](./no-goose-no-exit.md)** | 17 | [A bicycle keeps up with a bullet train](./no-goose-no-exit.md#t08) |
+| **[Lemonade Tower](./lemonade-tower.md)** | 24 | [Trump’s first shift at the lemonade stand](./lemonade-tower.md#t12) |
 
 ### Make a shot
 
